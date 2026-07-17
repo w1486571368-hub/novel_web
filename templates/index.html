@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>小说网站</title>
+
+</head>
+
+
+<body>
+
+
+<h1>小说列表</h1>
+
+
+{% for book in books %}
+
+<h2>
+
+<a href="/book/{{book.id}}">
+
+{{ book.title }}
+
+</a>
+
+</h2>
+
+<p>
+作者：{{book.author}}
+</p>
+
+
+<hr>
+
+
+{% endfor %}
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>{{book.title}}</title>
+
+</head>
+
+
+<body>
+
+
+<h1>{{book.title}}</h1>
+
+
+<h3>
+作者：{{book.author}}
+</h3>
+
+
+<p>
+简介：
+{{ book.description }}
+</p>
+
+
+<hr>
+
+<h2>
+章节目录
+</h2>
+
+
+<h2>
+章节目录
+</h2>
+
+
+{% for chapter in chapters %}
+
+<p>
+
+<a href="/chapter/{{chapter.id}}">
+
+{{chapter.chapter_title}}
+
+</a>
+
+</p>
+
+
+{% endfor %}
+
+
+</body>
+
+</html>
